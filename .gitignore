@@ -1,0 +1,17 @@
+/target/
+/dist/
+/downloads/
+/高画质/
+/.playwright-mcp/
+*.exe
+*.pdb
+*.part*
+*.mp4
+*.txt
+*.json*
+*.bak
+.env*
+__pycache__/
+/xt.py
+/test_xt.py
+/启动下载.bat
